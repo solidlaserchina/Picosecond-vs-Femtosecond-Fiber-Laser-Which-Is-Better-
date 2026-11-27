@@ -4,7 +4,7 @@ Choosing between a picosecond fiber laser and a femtosecond fiber laser is an im
 
 Both technologies deliver ultrashort laser pulses that can reduce unwanted thermal effects compared with longer-pulse laser systems. However, they differ in pulse duration, peak power, material interaction, processing quality, and system requirements.
 
-A **picosecond fiber laser** is often a practical choice when high processing speed, stable operation, and a balance between precision and production efficiency are required. A **(femtosecond fiber laser)[https://www.solid-laser.com/femtosecond-fiber-laser/]** is generally preferred when extremely fine features, minimal surrounding material damage, or specialized ultrafast optical interactions are critical.
+A **picosecond fiber laser** is often a practical choice when high processing speed, stable operation, and a balance between precision and production efficiency are required. A **[femtosecond fiber laser](https://www.solid-laser.com/femtosecond-fiber-laser/)** is generally preferred when extremely fine features, minimal surrounding material damage, or specialized ultrafast optical interactions are critical.
 
 The right choice is not determined by pulse duration alone. Material properties, wavelength, pulse energy, repetition rate, beam quality, and the required production result all influence performance.
 
